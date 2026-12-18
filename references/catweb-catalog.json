@@ -1,0 +1,1345 @@
+{
+  "classes": {
+    "Frame": {
+      "globalid": "W_",
+      "background_color": "#c8c8c8",
+      "class": "Frame",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "TextLabel": {
+      "align_y": "Center",
+      "rich": "false",
+      "text": "Text",
+      "font_size": "scaled",
+      "background_transparency": "1",
+      "align_x": "Center",
+      "class": "TextLabel",
+      "globalid": ">O",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "ImageLabel": {
+      "image_id": "107783162934966",
+      "image": "rbxassetid://70877710889686",
+      "globalid": "B?",
+      "class": "ImageLabel",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "TextButton?link": {
+      "align_y": "Center",
+      "font_color": "#4e9bff",
+      "auto_color": "true",
+      "text": "Link",
+      "background_color": "#ffffff",
+      "font_size": "scaled",
+      "align_x": "Center",
+      "class": "TextButton?link",
+      "globalid": "`e",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "ImageButton?link": {
+      "image_id": "107783162934966",
+      "image": "rbxassetid://70877710889686",
+      "globalid": "8#",
+      "class": "ImageButton?link",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "TextButton": {
+      "align_y": "Center",
+      "auto_color": "true",
+      "text": "Button",
+      "background_color": "#4e9bff",
+      "font_size": "scaled",
+      "align_x": "Center",
+      "class": "TextButton",
+      "globalid": "+z",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "ImageButton": {
+      "image_id": "107783162934966",
+      "image": "rbxassetid://70877710889686",
+      "globalid": " %",
+      "class": "ImageButton",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "TextButton?transfer": {
+      "align_y": "Center",
+      "font_color": "#000000",
+      "auto_color": "true",
+      "text": "Donation",
+      "background_color": "#68de5b",
+      "font_size": "scaled",
+      "background_transparency": "0",
+      "align_x": "Center",
+      "class": "TextButton?transfer",
+      "globalid": "{5",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "TextButton?avataritem": {
+      "align_y": "Center",
+      "font_color": "#000000",
+      "auto_color": "true",
+      "text": "Avatar Item",
+      "background_color": "#68de5b",
+      "font_size": "scaled",
+      "background_transparency": "0",
+      "align_x": "Center",
+      "class": "TextButton?avataritem",
+      "globalid": "I`",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "TextBox": {
+      "align_y": "Center",
+      "multiline": "false",
+      "globalid": ">J",
+      "rich": "false",
+      "background_transparency": "0",
+      "text": "",
+      "background_color": "#c8c8c8",
+      "font_size": "scaled",
+      "placeholder": "Input",
+      "align_x": "Center",
+      "placeholder_color": "#b2b2b2",
+      "class": "TextBox",
+      "editable": "true",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "UIStroke": {
+      "class": "UIStroke",
+      "globalid": "%m"
+    },
+    "UIGradient": {
+      "globalid": "/A",
+      "class": "UIGradient"
+    },
+    "UICorner": {
+      "radius": "0.1, 0",
+      "radius_top_left": "0.1, 0",
+      "radius_bottom_left": "0.1, 0",
+      "radius_bottom_right": "0.1, 0",
+      "class": "UICorner",
+      "globalid": "vG",
+      "radius_top_right": "0.1, 0"
+    },
+    "UIShadow": {
+      "globalid": "rW",
+      "class": "UIShadow"
+    },
+    "UIListLayout": {
+      "class": "UIListLayout",
+      "padding": "0, 0",
+      "globalid": "?I",
+      "sort": "LayoutOrder"
+    },
+    "UIGridLayout": {
+      "sort": "LayoutOrder",
+      "class": "UIGridLayout",
+      "padding": "0, 0",
+      "globalid": "3^",
+      "size": "{0.2, 0},{0.2, 0}"
+    },
+    "UIAspectRatioConstraint": {
+      "globalid": "'z",
+      "class": "UIAspectRatioConstraint"
+    },
+    "UISizeConstraint": {
+      "globalid": "vs",
+      "class": "UISizeConstraint"
+    },
+    "UITextSizeConstraint": {
+      "globalid": "J@",
+      "class": "UITextSizeConstraint"
+    },
+    "UIPadding": {
+      "globalid": "M0",
+      "class": "UIPadding"
+    },
+    "UIFlexItem": {
+      "globalid": "M)",
+      "class": "UIFlexItem"
+    },
+    "ScrollingFrame": {
+      "canvassize": "{0, 0},{2, 0}",
+      "globalid": "\"q",
+      "background_color": "#c8c8c8",
+      "class": "ScrollingFrame",
+      "size": "{0.1, 0},{0.1, 0}"
+    },
+    "script": {
+      "globalid": "Yt",
+      "class": "script"
+    },
+    "Folder": {
+      "globalid": "jJ",
+      "class": "Folder"
+    }
+  },
+  "events": {
+    "0": [
+      "When website loaded..."
+    ],
+    "1": [
+      "When",
+      {
+        "l": "button",
+        "t": "object"
+      },
+      "pressed..."
+    ],
+    "3": [
+      "When mouse enters",
+      {
+        "t": "object"
+      },
+      "..."
+    ],
+    "11": [
+      "When mouse down on",
+      {
+        "l": "button",
+        "t": "object"
+      },
+      "..."
+    ],
+    "2": [
+      "When",
+      {
+        "t": "key"
+      },
+      "pressed..."
+    ],
+    "10": [
+      "When",
+      {
+        "t": "object"
+      },
+      "changed..."
+    ],
+    "7": [
+      "When",
+      {
+        "l": "avataritem",
+        "t": "object"
+      },
+      "bought..."
+    ],
+    "15": [
+      "When donation completed..."
+    ],
+    "8": [
+      "When",
+      {
+        "l": "input",
+        "t": "object"
+      },
+      "submitted..."
+    ],
+    "9": [
+      "When message received..."
+    ],
+    "14": [
+      "When cross-site message received..."
+    ],
+    "6": [
+      "Define function",
+      {
+        "l": "function",
+        "t": "string"
+      }
+    ]
+  },
+  "actions": {
+    "0": [
+      "Log",
+      {
+        "t": "any"
+      }
+    ],
+    "1": [
+      "Warn",
+      {
+        "t": "any"
+      }
+    ],
+    "18": [
+      "If",
+      {
+        "t": "string",
+        "l": "any"
+      },
+      "is equal to",
+      {
+        "t": "string",
+        "l": "any"
+      }
+    ],
+    "25": [
+      "end"
+    ],
+    "20": [
+      "If",
+      {
+        "t": "string",
+        "l": "any"
+      },
+      "is greater than",
+      {
+        "t": "string",
+        "l": "any"
+      }
+    ],
+    "21": [
+      "If",
+      {
+        "t": "string",
+        "l": "any"
+      },
+      "is lower than",
+      {
+        "t": "string",
+        "l": "any"
+      }
+    ],
+    "37": [
+      "If",
+      {
+        "t": "string"
+      },
+      "contains",
+      {
+        "t": "string"
+      }
+    ],
+    "92": [
+      "If",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "exists"
+    ],
+    "44": [
+      "If",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "AND",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "112": [
+      "else"
+    ],
+    "22": [
+      "Repeat",
+      {
+        "t": "number"
+      },
+      "times"
+    ],
+    "23": [
+      "Repeat forever"
+    ],
+    "24": [
+      "Break"
+    ],
+    "8": [
+      "Make",
+      {
+        "t": "object"
+      },
+      "invisible"
+    ],
+    "9": [
+      "Make",
+      {
+        "t": "object"
+      },
+      "visible"
+    ],
+    "10": [
+      "Set",
+      {
+        "t": "object"
+      },
+      "text to",
+      {
+        "t": "string"
+      }
+    ],
+    "106": [
+      "Set",
+      {
+        "t": "object"
+      },
+      "image to",
+      {
+        "t": "id",
+        "assetbrowser": "image"
+      }
+    ],
+    "31": [
+      "Set",
+      {
+        "l": "property",
+        "t": "string"
+      },
+      "of",
+      {
+        "t": "object"
+      },
+      "to",
+      {
+        "t": "any"
+      }
+    ],
+    "88": [
+      "Tween",
+      {
+        "t": "string",
+        "l": "property"
+      },
+      "of",
+      {
+        "t": "object"
+      },
+      "to",
+      {
+        "t": "any"
+      },
+      "-",
+      {
+        "l": "time",
+        "t": "number"
+      },
+      {
+        "t": "string",
+        "l": "style"
+      },
+      {
+        "t": "string",
+        "l": "direction"
+      }
+    ],
+    "39": [
+      "Get",
+      {
+        "l": "property",
+        "t": "string"
+      },
+      "of",
+      {
+        "t": "object"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "138": [
+      "Set",
+      {
+        "t": "string",
+        "l": "attribute"
+      },
+      "of",
+      {
+        "t": "object"
+      },
+      "to",
+      {
+        "t": "any",
+        "l": "any?"
+      }
+    ],
+    "139": [
+      "Get",
+      {
+        "t": "string",
+        "l": "attribute"
+      },
+      "of",
+      {
+        "t": "object"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "140": [
+      "Get all attributes of",
+      {
+        "t": "object"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "table"
+      }
+    ],
+    "30": [
+      "Get text from",
+      {
+        "t": "object",
+        "l": "input"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "49": [
+      "Duplicate",
+      {
+        "t": "object"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable?"
+      }
+    ],
+    "50": [
+      "Delete",
+      {
+        "t": "object"
+      }
+    ],
+    "108": [
+      "If dark theme enabled"
+    ],
+    "127": [
+      "Get objects at position",
+      {
+        "t": "string",
+        "l": "x​"
+      },
+      {
+        "t": "string",
+        "l": "y​"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "array"
+      }
+    ],
+    "129": [
+      "Get",
+      {
+        "l": "info",
+        "t": "string"
+      },
+      "of asset",
+      {
+        "t": "string",
+        "l": "id"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "58": [
+      "Parent",
+      {
+        "t": "object"
+      },
+      "under",
+      {
+        "t": "object"
+      }
+    ],
+    "97": [
+      "Get parent of",
+      {
+        "t": "object"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "99": [
+      "Find child named",
+      {
+        "t": "string"
+      },
+      "in",
+      {
+        "t": "object"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "101": [
+      "Get children of",
+      {
+        "t": "object"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "table"
+      }
+    ],
+    "104": [
+      "If",
+      {
+        "t": "object"
+      },
+      "is child of",
+      {
+        "t": "object"
+      }
+    ],
+    "117": [
+      "Get URL →",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "4": [
+      "Redirect to",
+      {
+        "href": "true",
+        "t": "string"
+      }
+    ],
+    "67": [
+      "Get query string parameter",
+      {
+        "t": "string"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "11": [
+      "Set",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "to",
+      {
+        "t": "string",
+        "l": "any"
+      }
+    ],
+    "12": [
+      "Increase",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "by",
+      {
+        "t": "number"
+      }
+    ],
+    "13": [
+      "Decrease",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "by",
+      {
+        "t": "number"
+      }
+    ],
+    "14": [
+      "Multiply",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "by",
+      {
+        "t": "number"
+      }
+    ],
+    "40": [
+      "Raise",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "to the power of",
+      {
+        "t": "number"
+      }
+    ],
+    "15": [
+      "Divide",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "by",
+      {
+        "t": "number"
+      }
+    ],
+    "41": [
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "modulo",
+      {
+        "t": "number"
+      }
+    ],
+    "16": [
+      "Round",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "114": [
+      "Run math function",
+      {
+        "l": "function​",
+        "t": "string"
+      },
+      {
+        "t": "tuple"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "27": [
+      "Set",
+      {
+        "t": "string",
+        "l": "var"
+      },
+      "to random",
+      {
+        "t": "number",
+        "l": "n"
+      },
+      "-",
+      {
+        "t": "number",
+        "l": "n"
+      }
+    ],
+    "96": [
+      "Delete",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "5": [
+      "Play audio",
+      {
+        "t": "string",
+        "assetbrowser": "audio",
+        "l": "id"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable?"
+      }
+    ],
+    "26": [
+      "Play looped audio",
+      {
+        "t": "string",
+        "assetbrowser": "audio",
+        "l": "id"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable?"
+      }
+    ],
+    "73": [
+      "Set volume of",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "to",
+      {
+        "t": "number"
+      }
+    ],
+    "77": [
+      "Set speed of",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "to",
+      {
+        "t": "number"
+      }
+    ],
+    "94": [
+      "Set",
+      {
+        "l": "property",
+        "t": "string"
+      },
+      "of",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "to",
+      {
+        "t": "any"
+      }
+    ],
+    "95": [
+      "Get",
+      {
+        "l": "property",
+        "t": "string"
+      },
+      "of",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "74": [
+      "Stop audio",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "79": [
+      "If left mouse button down"
+    ],
+    "82": [
+      "If",
+      {
+        "t": "key"
+      },
+      "down"
+    ],
+    "84": [
+      "Get viewport size →",
+      {
+        "t": "string",
+        "l": "x"
+      },
+      {
+        "t": "string",
+        "l": "y"
+      }
+    ],
+    "85": [
+      "Get cursor position →",
+      {
+        "t": "string",
+        "l": "x"
+      },
+      {
+        "t": "string",
+        "l": "y"
+      }
+    ],
+    "135": [
+      "Set mouse icon to",
+      {
+        "t": "id",
+        "assetbrowser": "image",
+        "l": "id?"
+      }
+    ],
+    "136": [
+      "Hide mouse cursor"
+    ],
+    "32": [
+      "Broadcast",
+      {
+        "t": "string",
+        "l": "message"
+      },
+      "across page"
+    ],
+    "33": [
+      "Broadcast",
+      {
+        "t": "string",
+        "l": "message"
+      },
+      "across site"
+    ],
+    "130": [
+      "Broadcast",
+      {
+        "t": "string",
+        "l": "message"
+      },
+      "cross-site to",
+      {
+        "t": "string",
+        "href": "true",
+        "l": "page"
+      }
+    ],
+    "51": [
+      "Get local username →",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "34": [
+      "Set",
+      {
+        "t": "string",
+        "l": "cookie"
+      },
+      "to",
+      {
+        "t": "any"
+      }
+    ],
+    "35": [
+      "Increase",
+      {
+        "t": "string",
+        "l": "cookie"
+      },
+      "by",
+      {
+        "t": "number"
+      }
+    ],
+    "62": [
+      "Delete cookie",
+      {
+        "t": "string",
+        "l": "cookie"
+      }
+    ],
+    "36": [
+      "Get cookie",
+      {
+        "t": "string",
+        "l": "cookie"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "68": [
+      "Get unix timestamp →",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "83": [
+      "Get tick →",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "118": [
+      "Get timezone →",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "71": [
+      "Format current date/time",
+      {
+        "t": "string",
+        "l": "format"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "119": [
+      "Convert",
+      {
+        "t": "string",
+        "l": "hex"
+      },
+      "to RGB →",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "121": [
+      "Convert",
+      {
+        "t": "string",
+        "l": "RGB"
+      },
+      "to hex →",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "123": [
+      "Lerp",
+      {
+        "t": "string",
+        "l": "hex"
+      },
+      "to",
+      {
+        "t": "string",
+        "l": "hex"
+      },
+      "by",
+      {
+        "t": "number",
+        "l": "alpha"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "42": [
+      "Sub",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      {
+        "t": "number",
+        "l": "start"
+      },
+      "-",
+      {
+        "t": "number",
+        "l": "end"
+      }
+    ],
+    "43": [
+      "Replace",
+      {
+        "t": "string"
+      },
+      "in",
+      {
+        "t": "string",
+        "l": "variable"
+      },
+      "by",
+      {
+        "t": "string"
+      }
+    ],
+    "48": [
+      "Get length of",
+      {
+        "t": "string"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "57": [
+      "Split",
+      {
+        "t": "string"
+      },
+      {
+        "t": "string",
+        "l": "separator"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "table"
+      }
+    ],
+    "69": [
+      "Lower",
+      {
+        "t": "string"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "70": [
+      "Upper",
+      {
+        "t": "string"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "109": [
+      "Concatenate",
+      {
+        "t": "string"
+      },
+      "with",
+      {
+        "t": "string"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "54": [
+      "Create table",
+      {
+        "t": "string",
+        "l": "table"
+      }
+    ],
+    "55": [
+      "Set entry",
+      {
+        "t": "string",
+        "l": "entry"
+      },
+      "of",
+      {
+        "t": "string",
+        "l": "table"
+      },
+      "to",
+      {
+        "t": "string",
+        "l": "any"
+      }
+    ],
+    "89": [
+      "Insert",
+      {
+        "t": "string",
+        "l": "any"
+      },
+      "at position",
+      {
+        "t": "number",
+        "l": "number?"
+      },
+      "of",
+      {
+        "t": "string",
+        "l": "array"
+      }
+    ],
+    "56": [
+      "Get entry",
+      {
+        "t": "string",
+        "l": "entry"
+      },
+      "of",
+      {
+        "t": "string",
+        "l": "table"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "90": [
+      "Delete entry",
+      {
+        "t": "string",
+        "l": "entry"
+      },
+      "of",
+      {
+        "t": "string",
+        "l": "table"
+      }
+    ],
+    "91": [
+      "Remove entry at position",
+      {
+        "t": "number",
+        "l": "number?"
+      },
+      "of",
+      {
+        "t": "string",
+        "l": "array"
+      }
+    ],
+    "59": [
+      "Get length of",
+      {
+        "t": "string",
+        "l": "array"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "113": [
+      "Iterate through",
+      {
+        "t": "string",
+        "l": "table"
+      },
+      "({l!index},{l!value})"
+    ],
+    "110": [
+      "Join",
+      {
+        "t": "string",
+        "l": "array"
+      },
+      "using",
+      {
+        "t": "string",
+        "l": "string"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable"
+      }
+    ],
+    "133": [
+      "Run function in background",
+      {
+        "t": "string",
+        "l": "function"
+      },
+      {
+        "t": "tuple"
+      }
+    ],
+    "132": [
+      "Run function",
+      {
+        "t": "string",
+        "l": "function"
+      },
+      {
+        "t": "tuple"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "variable?"
+      }
+    ],
+    "134": [
+      "Run function protected",
+      {
+        "t": "string",
+        "l": "function"
+      },
+      {
+        "t": "tuple"
+      },
+      "→",
+      {
+        "t": "string",
+        "l": "success_variable?"
+      },
+      {
+        "t": "string",
+        "l": "variable?"
+      }
+    ],
+    "115": [
+      "Return",
+      {
+        "t": "string",
+        "l": "any"
+      }
+    ],
+    "124": [
+      {
+        "value": "Run Function E to encode string",
+        "t": "string",
+        "l": "comment"
+      }
+    ],
+    "93": [
+      "If",
+      {
+        "value": "{o!chars}",
+        "t": "string",
+        "l": "variable"
+      },
+      "doesn't exist"
+    ],
+    "3": [
+      "Wait",
+      {
+        "value": "0.01",
+        "t": "number"
+      },
+      "seconds"
+    ],
+    "19": [
+      "If",
+      {
+        "value": "{l!temp}",
+        "t": "string",
+        "l": "any"
+      },
+      "is not equal to",
+      {
+        "t": "string",
+        "value": "",
+        "l": "any"
+      }
+    ]
+  }
+}

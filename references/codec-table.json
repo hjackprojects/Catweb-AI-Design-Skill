@@ -1,0 +1,1105 @@
+{
+  "provenance": "Derived from attached File.rbx Decoder initialization. Raw tokens preserved. Runtime interpretation of escaped braces and percent needs Catweb verification.",
+  "entries": [
+    {
+      "code": "1",
+      "raw": " ",
+      "character": " "
+    },
+    {
+      "code": "2",
+      "raw": "!",
+      "character": "!"
+    },
+    {
+      "code": "3",
+      "raw": "\"",
+      "character": "\""
+    },
+    {
+      "code": "4",
+      "raw": "#",
+      "character": "#"
+    },
+    {
+      "code": "5",
+      "raw": "$",
+      "character": "$"
+    },
+    {
+      "code": "6",
+      "raw": "%%",
+      "character": "%"
+    },
+    {
+      "code": "7",
+      "raw": "'",
+      "character": "'"
+    },
+    {
+      "code": "8",
+      "raw": "(",
+      "character": "("
+    },
+    {
+      "code": "9",
+      "raw": ")",
+      "character": ")"
+    },
+    {
+      "code": "11",
+      "raw": "+",
+      "character": "+"
+    },
+    {
+      "code": "12",
+      "raw": ",",
+      "character": ","
+    },
+    {
+      "code": "13",
+      "raw": "-",
+      "character": "-"
+    },
+    {
+      "code": "14",
+      "raw": ".",
+      "character": "."
+    },
+    {
+      "code": "15",
+      "raw": "/",
+      "character": "/"
+    },
+    {
+      "code": "16",
+      "raw": "\\{",
+      "character": "{"
+    },
+    {
+      "code": "17",
+      "raw": "|",
+      "character": "|"
+    },
+    {
+      "code": "18",
+      "raw": "\\}",
+      "character": "}"
+    },
+    {
+      "code": "19",
+      "raw": "@",
+      "character": "@"
+    },
+    {
+      "code": "21",
+      "raw": "~",
+      "character": "~"
+    },
+    {
+      "code": "22",
+      "raw": "→",
+      "character": "→"
+    },
+    {
+      "code": "23",
+      "raw": "’",
+      "character": "’"
+    },
+    {
+      "code": "24",
+      "raw": "—",
+      "character": "—"
+    },
+    {
+      "code": "25",
+      "raw": "&",
+      "character": "&"
+    },
+    {
+      "code": "26",
+      "raw": ":",
+      "character": ":"
+    },
+    {
+      "code": "27",
+      "raw": ";",
+      "character": ";"
+    },
+    {
+      "code": "28",
+      "raw": "?",
+      "character": "?"
+    },
+    {
+      "code": "29",
+      "raw": "=",
+      "character": "="
+    },
+    {
+      "code": "31",
+      "raw": "A",
+      "character": "A"
+    },
+    {
+      "code": "32",
+      "raw": "B",
+      "character": "B"
+    },
+    {
+      "code": "33",
+      "raw": "C",
+      "character": "C"
+    },
+    {
+      "code": "34",
+      "raw": "D",
+      "character": "D"
+    },
+    {
+      "code": "35",
+      "raw": "E",
+      "character": "E"
+    },
+    {
+      "code": "36",
+      "raw": "F",
+      "character": "F"
+    },
+    {
+      "code": "37",
+      "raw": "G",
+      "character": "G"
+    },
+    {
+      "code": "38",
+      "raw": "H",
+      "character": "H"
+    },
+    {
+      "code": "39",
+      "raw": "I",
+      "character": "I"
+    },
+    {
+      "code": "41",
+      "raw": "J",
+      "character": "J"
+    },
+    {
+      "code": "42",
+      "raw": "K",
+      "character": "K"
+    },
+    {
+      "code": "43",
+      "raw": "L",
+      "character": "L"
+    },
+    {
+      "code": "44",
+      "raw": "M",
+      "character": "M"
+    },
+    {
+      "code": "45",
+      "raw": "N",
+      "character": "N"
+    },
+    {
+      "code": "46",
+      "raw": "O",
+      "character": "O"
+    },
+    {
+      "code": "47",
+      "raw": "P",
+      "character": "P"
+    },
+    {
+      "code": "48",
+      "raw": "Q",
+      "character": "Q"
+    },
+    {
+      "code": "49",
+      "raw": "R",
+      "character": "R"
+    },
+    {
+      "code": "51",
+      "raw": "S",
+      "character": "S"
+    },
+    {
+      "code": "52",
+      "raw": "T",
+      "character": "T"
+    },
+    {
+      "code": "53",
+      "raw": "U",
+      "character": "U"
+    },
+    {
+      "code": "54",
+      "raw": "V",
+      "character": "V"
+    },
+    {
+      "code": "55",
+      "raw": "W",
+      "character": "W"
+    },
+    {
+      "code": "56",
+      "raw": "X",
+      "character": "X"
+    },
+    {
+      "code": "57",
+      "raw": "Y",
+      "character": "Y"
+    },
+    {
+      "code": "58",
+      "raw": "Z",
+      "character": "Z"
+    },
+    {
+      "code": "59",
+      "raw": "[",
+      "character": "["
+    },
+    {
+      "code": "61",
+      "raw": "\\",
+      "character": "\\"
+    },
+    {
+      "code": "62",
+      "raw": "]",
+      "character": "]"
+    },
+    {
+      "code": "63",
+      "raw": "^",
+      "character": "^"
+    },
+    {
+      "code": "64",
+      "raw": "_",
+      "character": "_"
+    },
+    {
+      "code": "65",
+      "raw": "`",
+      "character": "`"
+    },
+    {
+      "code": "66",
+      "raw": "<",
+      "character": "<"
+    },
+    {
+      "code": "67",
+      "raw": ">",
+      "character": ">"
+    },
+    {
+      "code": "68",
+      "raw": "*",
+      "character": "*"
+    },
+    {
+      "code": "69",
+      "raw": "a",
+      "character": "a"
+    },
+    {
+      "code": "71",
+      "raw": "b",
+      "character": "b"
+    },
+    {
+      "code": "72",
+      "raw": "c",
+      "character": "c"
+    },
+    {
+      "code": "73",
+      "raw": "d",
+      "character": "d"
+    },
+    {
+      "code": "74",
+      "raw": "e",
+      "character": "e"
+    },
+    {
+      "code": "75",
+      "raw": "f",
+      "character": "f"
+    },
+    {
+      "code": "76",
+      "raw": "g",
+      "character": "g"
+    },
+    {
+      "code": "77",
+      "raw": "h",
+      "character": "h"
+    },
+    {
+      "code": "78",
+      "raw": "i",
+      "character": "i"
+    },
+    {
+      "code": "79",
+      "raw": "j",
+      "character": "j"
+    },
+    {
+      "code": "81",
+      "raw": "k",
+      "character": "k"
+    },
+    {
+      "code": "82",
+      "raw": "l",
+      "character": "l"
+    },
+    {
+      "code": "83",
+      "raw": "m",
+      "character": "m"
+    },
+    {
+      "code": "84",
+      "raw": "n",
+      "character": "n"
+    },
+    {
+      "code": "85",
+      "raw": "o",
+      "character": "o"
+    },
+    {
+      "code": "86",
+      "raw": "p",
+      "character": "p"
+    },
+    {
+      "code": "87",
+      "raw": "q",
+      "character": "q"
+    },
+    {
+      "code": "88",
+      "raw": "r",
+      "character": "r"
+    },
+    {
+      "code": "89",
+      "raw": "s",
+      "character": "s"
+    },
+    {
+      "code": "91",
+      "raw": "t",
+      "character": "t"
+    },
+    {
+      "code": "92",
+      "raw": "u",
+      "character": "u"
+    },
+    {
+      "code": "93",
+      "raw": "v",
+      "character": "v"
+    },
+    {
+      "code": "94",
+      "raw": "w",
+      "character": "w"
+    },
+    {
+      "code": "95",
+      "raw": "x",
+      "character": "x"
+    },
+    {
+      "code": "96",
+      "raw": "y",
+      "character": "y"
+    },
+    {
+      "code": "97",
+      "raw": "z",
+      "character": "z"
+    },
+    {
+      "code": "98",
+      "raw": "1",
+      "character": "1"
+    },
+    {
+      "code": "99",
+      "raw": "2",
+      "character": "2"
+    },
+    {
+      "code": "111",
+      "raw": "3",
+      "character": "3"
+    },
+    {
+      "code": "112",
+      "raw": "4",
+      "character": "4"
+    },
+    {
+      "code": "113",
+      "raw": "5",
+      "character": "5"
+    },
+    {
+      "code": "114",
+      "raw": "6",
+      "character": "6"
+    },
+    {
+      "code": "115",
+      "raw": "7",
+      "character": "7"
+    },
+    {
+      "code": "116",
+      "raw": "8",
+      "character": "8"
+    },
+    {
+      "code": "117",
+      "raw": "9",
+      "character": "9"
+    },
+    {
+      "code": "118",
+      "raw": "0",
+      "character": "0"
+    },
+    {
+      "code": "119",
+      "raw": "⌦",
+      "character": "⌦"
+    },
+    {
+      "code": "121",
+      "raw": "€",
+      "character": "€"
+    },
+    {
+      "code": "122",
+      "raw": "ƒ",
+      "character": "ƒ"
+    },
+    {
+      "code": "123",
+      "raw": "„",
+      "character": "„"
+    },
+    {
+      "code": "124",
+      "raw": "…",
+      "character": "…"
+    },
+    {
+      "code": "125",
+      "raw": "†",
+      "character": "†"
+    },
+    {
+      "code": "126",
+      "raw": "‡",
+      "character": "‡"
+    },
+    {
+      "code": "127",
+      "raw": "ˆ",
+      "character": "ˆ"
+    },
+    {
+      "code": "128",
+      "raw": "‰",
+      "character": "‰"
+    },
+    {
+      "code": "129",
+      "raw": "Š",
+      "character": "Š"
+    },
+    {
+      "code": "131",
+      "raw": "‹",
+      "character": "‹"
+    },
+    {
+      "code": "132",
+      "raw": "Œ",
+      "character": "Œ"
+    },
+    {
+      "code": "133",
+      "raw": "Ž",
+      "character": "Ž"
+    },
+    {
+      "code": "134",
+      "raw": "‘",
+      "character": "‘"
+    },
+    {
+      "code": "135",
+      "raw": "!!",
+      "character": "!!"
+    },
+    {
+      "code": "136",
+      "raw": "“",
+      "character": "“"
+    },
+    {
+      "code": "137",
+      "raw": "”",
+      "character": "”"
+    },
+    {
+      "code": "138",
+      "raw": "•",
+      "character": "•"
+    },
+    {
+      "code": "139",
+      "raw": "–",
+      "character": "–"
+    },
+    {
+      "code": "141",
+      "raw": "!!",
+      "character": "!!"
+    },
+    {
+      "code": "142",
+      "raw": "˜",
+      "character": "˜"
+    },
+    {
+      "code": "143",
+      "raw": "™",
+      "character": "™"
+    },
+    {
+      "code": "144",
+      "raw": "š",
+      "character": "š"
+    },
+    {
+      "code": "145",
+      "raw": "›",
+      "character": "›"
+    },
+    {
+      "code": "146",
+      "raw": "œ",
+      "character": "œ"
+    },
+    {
+      "code": "147",
+      "raw": "ž",
+      "character": "ž"
+    },
+    {
+      "code": "148",
+      "raw": "Ÿ",
+      "character": "Ÿ"
+    },
+    {
+      "code": "149",
+      "raw": "¡",
+      "character": "¡"
+    },
+    {
+      "code": "151",
+      "raw": "¢",
+      "character": "¢"
+    },
+    {
+      "code": "152",
+      "raw": "£",
+      "character": "£"
+    },
+    {
+      "code": "153",
+      "raw": "¤",
+      "character": "¤"
+    },
+    {
+      "code": "154",
+      "raw": "¥",
+      "character": "¥"
+    },
+    {
+      "code": "155",
+      "raw": "¦",
+      "character": "¦"
+    },
+    {
+      "code": "156",
+      "raw": "§",
+      "character": "§"
+    },
+    {
+      "code": "157",
+      "raw": "¨",
+      "character": "¨"
+    },
+    {
+      "code": "158",
+      "raw": "©",
+      "character": "©"
+    },
+    {
+      "code": "159",
+      "raw": "ª",
+      "character": "ª"
+    },
+    {
+      "code": "161",
+      "raw": "«",
+      "character": "«"
+    },
+    {
+      "code": "162",
+      "raw": "¬",
+      "character": "¬"
+    },
+    {
+      "code": "163",
+      "raw": "®",
+      "character": "®"
+    },
+    {
+      "code": "164",
+      "raw": "¯",
+      "character": "¯"
+    },
+    {
+      "code": "165",
+      "raw": "°",
+      "character": "°"
+    },
+    {
+      "code": "166",
+      "raw": "±",
+      "character": "±"
+    },
+    {
+      "code": "167",
+      "raw": "²",
+      "character": "²"
+    },
+    {
+      "code": "168",
+      "raw": "³",
+      "character": "³"
+    },
+    {
+      "code": "169",
+      "raw": "´",
+      "character": "´"
+    },
+    {
+      "code": "171",
+      "raw": "µ",
+      "character": "µ"
+    },
+    {
+      "code": "172",
+      "raw": "¶",
+      "character": "¶"
+    },
+    {
+      "code": "173",
+      "raw": "·",
+      "character": "·"
+    },
+    {
+      "code": "174",
+      "raw": "¸",
+      "character": "¸"
+    },
+    {
+      "code": "175",
+      "raw": "¹",
+      "character": "¹"
+    },
+    {
+      "code": "176",
+      "raw": "º",
+      "character": "º"
+    },
+    {
+      "code": "177",
+      "raw": "»",
+      "character": "»"
+    },
+    {
+      "code": "178",
+      "raw": "¼",
+      "character": "¼"
+    },
+    {
+      "code": "179",
+      "raw": "½",
+      "character": "½"
+    },
+    {
+      "code": "181",
+      "raw": "¾",
+      "character": "¾"
+    },
+    {
+      "code": "182",
+      "raw": "¿",
+      "character": "¿"
+    },
+    {
+      "code": "183",
+      "raw": "À",
+      "character": "À"
+    },
+    {
+      "code": "184",
+      "raw": "Á",
+      "character": "Á"
+    },
+    {
+      "code": "185",
+      "raw": "Â",
+      "character": "Â"
+    },
+    {
+      "code": "186",
+      "raw": "Ã",
+      "character": "Ã"
+    },
+    {
+      "code": "187",
+      "raw": "Ä",
+      "character": "Ä"
+    },
+    {
+      "code": "188",
+      "raw": "Å",
+      "character": "Å"
+    },
+    {
+      "code": "189",
+      "raw": "Æ",
+      "character": "Æ"
+    },
+    {
+      "code": "191",
+      "raw": "Ç",
+      "character": "Ç"
+    },
+    {
+      "code": "192",
+      "raw": "È",
+      "character": "È"
+    },
+    {
+      "code": "193",
+      "raw": "É",
+      "character": "É"
+    },
+    {
+      "code": "194",
+      "raw": "Ê",
+      "character": "Ê"
+    },
+    {
+      "code": "195",
+      "raw": "Ë",
+      "character": "Ë"
+    },
+    {
+      "code": "196",
+      "raw": "Ì",
+      "character": "Ì"
+    },
+    {
+      "code": "197",
+      "raw": "Í",
+      "character": "Í"
+    },
+    {
+      "code": "198",
+      "raw": "Î",
+      "character": "Î"
+    },
+    {
+      "code": "199",
+      "raw": "Ï",
+      "character": "Ï"
+    },
+    {
+      "code": "211",
+      "raw": "Ð",
+      "character": "Ð"
+    },
+    {
+      "code": "212",
+      "raw": "Ñ",
+      "character": "Ñ"
+    },
+    {
+      "code": "213",
+      "raw": "Ò",
+      "character": "Ò"
+    },
+    {
+      "code": "214",
+      "raw": "Ó",
+      "character": "Ó"
+    },
+    {
+      "code": "215",
+      "raw": "Ô",
+      "character": "Ô"
+    },
+    {
+      "code": "216",
+      "raw": "Õ",
+      "character": "Õ"
+    },
+    {
+      "code": "217",
+      "raw": "Ö",
+      "character": "Ö"
+    },
+    {
+      "code": "218",
+      "raw": "×",
+      "character": "×"
+    },
+    {
+      "code": "219",
+      "raw": "Ø",
+      "character": "Ø"
+    },
+    {
+      "code": "221",
+      "raw": "Ù",
+      "character": "Ù"
+    },
+    {
+      "code": "222",
+      "raw": "Ú",
+      "character": "Ú"
+    },
+    {
+      "code": "223",
+      "raw": "Û",
+      "character": "Û"
+    },
+    {
+      "code": "224",
+      "raw": "Ü",
+      "character": "Ü"
+    },
+    {
+      "code": "225",
+      "raw": "Ý",
+      "character": "Ý"
+    },
+    {
+      "code": "226",
+      "raw": "Þ",
+      "character": "Þ"
+    },
+    {
+      "code": "227",
+      "raw": "ß",
+      "character": "ß"
+    },
+    {
+      "code": "228",
+      "raw": "à",
+      "character": "à"
+    },
+    {
+      "code": "229",
+      "raw": "á",
+      "character": "á"
+    },
+    {
+      "code": "231",
+      "raw": "â",
+      "character": "â"
+    },
+    {
+      "code": "232",
+      "raw": "ã",
+      "character": "ã"
+    },
+    {
+      "code": "233",
+      "raw": "ä",
+      "character": "ä"
+    },
+    {
+      "code": "234",
+      "raw": "å",
+      "character": "å"
+    },
+    {
+      "code": "235",
+      "raw": "æ",
+      "character": "æ"
+    },
+    {
+      "code": "236",
+      "raw": "ç",
+      "character": "ç"
+    },
+    {
+      "code": "237",
+      "raw": "è",
+      "character": "è"
+    },
+    {
+      "code": "238",
+      "raw": "é",
+      "character": "é"
+    },
+    {
+      "code": "239",
+      "raw": "ê",
+      "character": "ê"
+    },
+    {
+      "code": "241",
+      "raw": "ë",
+      "character": "ë"
+    },
+    {
+      "code": "242",
+      "raw": "ì",
+      "character": "ì"
+    },
+    {
+      "code": "243",
+      "raw": "í",
+      "character": "í"
+    },
+    {
+      "code": "244",
+      "raw": "î",
+      "character": "î"
+    },
+    {
+      "code": "245",
+      "raw": "ï",
+      "character": "ï"
+    },
+    {
+      "code": "246",
+      "raw": "ð",
+      "character": "ð"
+    },
+    {
+      "code": "247",
+      "raw": "ñ",
+      "character": "ñ"
+    },
+    {
+      "code": "248",
+      "raw": "ò",
+      "character": "ò"
+    },
+    {
+      "code": "249",
+      "raw": "ó",
+      "character": "ó"
+    },
+    {
+      "code": "251",
+      "raw": "ô",
+      "character": "ô"
+    },
+    {
+      "code": "252",
+      "raw": "õ",
+      "character": "õ"
+    },
+    {
+      "code": "253",
+      "raw": "ö",
+      "character": "ö"
+    },
+    {
+      "code": "254",
+      "raw": "÷",
+      "character": "÷"
+    },
+    {
+      "code": "255",
+      "raw": "ø",
+      "character": "ø"
+    },
+    {
+      "code": "256",
+      "raw": "ù",
+      "character": "ù"
+    },
+    {
+      "code": "257",
+      "raw": "ú",
+      "character": "ú"
+    },
+    {
+      "code": "258",
+      "raw": "û",
+      "character": "û"
+    },
+    {
+      "code": "259",
+      "raw": "ü",
+      "character": "ü"
+    },
+    {
+      "code": "261",
+      "raw": "ý",
+      "character": "ý"
+    },
+    {
+      "code": "262",
+      "raw": "þ",
+      "character": "þ"
+    },
+    {
+      "code": "263",
+      "raw": "ÿ",
+      "character": "ÿ"
+    },
+    {
+      "code": "264",
+      "raw": "\n",
+      "character": "\n"
+    }
+  ]
+}

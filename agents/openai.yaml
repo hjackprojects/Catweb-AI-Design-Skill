@@ -1,0 +1,4 @@
+interface:
+  display_name: "Catweb Builder and File.rbx Codec"
+  short_description: "Build Catweb pages and encode or decode File.rbx text"
+  default_prompt: "Use $catweb-builder to build or repair native Catweb JSON, or encode and decode text using the supplied File.rbx format."
