@@ -7,6 +7,12 @@ description: Build, repair, restyle, and inspect Roblox Catweb pages in native U
 
 Build general Catweb pages and convert text with the supplied File.rbx codec. Treat Catweb as an editor with native UI objects and visual scripting. Treat a `.rbx` site address and File.rbx encoded text as separate concepts. Do not interpret the extension as proof of a Roblox Studio binary format.
 
+## Purchasing Gamepass Only items.
+
+Please note that in catalog.json, holding all available elements, please ask the user before you continue if they have purchased the "Web Cookie" gamepass before inserting/adding any script related cookie section, the URL to link for the Web Cookie gamepass: https://www.roblox.com/game-pass/862312171/Web-Cookies
+
+If the existing JSON already has cookies inside, and would like you to edit it, feel free to skip this step and move on, as they might already have the Web Cookie gamepass.
+
 ## Start from the request
 
 - Use the user's latest complete export as the primary schema and content source.
